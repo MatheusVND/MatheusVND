@@ -28,9 +28,19 @@ Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy, com intere
 
 <div align="center">
 
-<img width="54%" src="https://ghstats.dev/api/card?username=MatheusVND&alltime=true&theme=tokyonight&show_icons=true&show_ring=true&border_radius=10&hide=week,trend,avg,active_day" alt="GitHub Statistics"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MatheusVND&theme=tokyonight" alt="GitHub Stats"/>
 
-<img width="42%" src="https://ghstats.dev/api/langs?username=MatheusVND&theme=tokyonight&layout=bar&border_radius=10&max_langs=8" alt="Most Used Languages"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MatheusVND&theme=tokyonight" alt="Most Used Languages"/>
+
+</div>
+
+<div align="center">
+
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMatheusVND&query=%24.public_repos&label=Repositories&color=007ACC&style=for-the-badge&logo=github)
+
+![Followers](https://img.shields.io/github/followers/MatheusVND?style=for-the-badge&logo=github&label=Followers&color=007ACC)
+
+![Stars](https://img.shields.io/github/stars/MatheusVND?style=for-the-badge&logo=github&label=Stars&color=007ACC)
 
 </div>
 
@@ -47,6 +57,8 @@ Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy, com intere
 
 </div>
 
+---
+
 ## ⚙️ Ferramentas de desenvolvimento
 
 <div align="center">
@@ -55,6 +67,7 @@ Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy, com intere
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 </div>
 
@@ -64,7 +77,11 @@ Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy, com intere
 
 <div align="center">
 
-<img width="95%" src="https://ghstats.dev/api/sparkline?username=MatheusVND&days=90&width=800&height=200&theme=tokyonight&border_radius=10" alt="GitHub Activity"/>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MatheusVND&theme=tokyonight" alt="Contribution Activity"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MatheusVND&theme=tokyonight" alt="Commit Languages"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MatheusVND&theme=tokyonight&utcOffset=-3" alt="Productive Time"/>
 
 </div>
 
@@ -83,18 +100,50 @@ Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy, com intere
 
 ---
 
-## 📂 Projetos
 
-Projetos acadêmicos e pessoais voltados ao desenvolvimento de soluções tecnológicas e à resolução de problemas reais.
+## 🚀 Projeto em destaque
 
-[![Repositories](https://img.shields.io/badge/Explorar_meus_repositórios-181717?style=for-the-badge&logo=github)](https://github.com/MatheusVND?tab=repositories)
+### 🚌 BusTrack — Sistema de Rastreamento Veicular
+
+![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow?style=for-the-badge)
+![Version](https://img.shields.io/badge/Versão-MVP-blue?style=for-the-badge)
+
+O BusTrack é um projeto de software voltado ao rastreamento de veículos, com foco no acompanhamento de localização via GPS, monitoramento de rotas e gestão de informações de transporte.
+
+### Objetivos do projeto
+
+- Rastreamento de veículos via GPS.
+- Monitoramento de localização em mapas.
+- Gerenciamento de veículos, rotas e paradas.
+- Desenvolvimento de uma API.
+- Armazenamento de dados.
+- Segurança e proteção das informações.
+
+### Tecnologias utilizadas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Etapas de desenvolvimento
+
+- [x] Estrutura inicial do backend
+- [x] Configuração inicial do banco de dados
+- [x] Estrutura inicial da API
+- [ ] Validação funcional do backend
+- [ ] Sistema de autenticação
+- [ ] Integração com GPS
+- [ ] Desenvolvimento do frontend
+- [ ] Testes de integração
+- [ ] Publicação do sistema
 
 ---
 
-<div align="center">
+## 📂 Outros projetos
 
-### Learning. Building. Evolving.
+Desenvolvimento de projetos acadêmicos e pessoais voltados à engenharia de software, automação e inteligência artificial.
 
-*Transformando conhecimento em soluções através da tecnologia.*
-
-</div>
+[![Repositories](https://img.shields.io/badge/Explorar_meus_repositórios-181717?style=for-the-badge&logo=github)](https://github.com/MatheusVND?tab=repositories)
