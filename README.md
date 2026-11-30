@@ -1,134 +1,31 @@
-
 <div align="center">
 
 # Matheus Vanderlei de Godoi
 
-### Software Engineering | Artificial Intelligence | Technology
-
-[![GitHub](https://img.shields.io/badge/GitHub-MatheusVND-181717?style=for-the-badge&logo=github)](https://github.com/MatheusVND)
+### Software Engineering | Backend | Python | APIs | AI | Automation
 
 </div>
 
----
+## Sobre mim
 
-## 👨‍💻 Sobre mim
+Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy. Desenvolvo projetos pessoais e acadêmicos com foco em backend, APIs REST, inteligência artificial e automação de processos, buscando aplicar meus conhecimentos em soluções tecnológicas reais.
 
-Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy, com interesse em desenvolvimento de software, inteligência artificial, automação de processos e soluções tecnológicas.
+## Experiência e formação
 
-- 🎓 Graduando em Engenharia de Software.
-- 💼 Jovem Aprendiz na bp bioenergy.
-- 🤖 Entusiasta de Inteligência Artificial.
-- 💻 Desenvolvimento de projetos acadêmicos e pessoais.
-- 📊 Automação de processos e planilhas.
-- 📚 Em constante evolução profissional.
+- **bp bioenergy:** Jovem Aprendiz, com atuação em organização de informações, planilhas, sistemas corporativos e automações simples.
+- **Engenharia de Software:** graduação em andamento (2º período).
 
----
+## Projetos em destaque
 
-## 📊 GitHub Statistics
+### BusTrack | Sistema de rastreamento veicular
 
-<div align="center">
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-yellow?style=flat-square)
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MatheusVND&theme=tokyonight" alt="GitHub Stats"/>
+Projeto pessoal voltado ao rastreamento de veículos via GPS, monitoramento de rotas e gestão de informações de transporte.
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MatheusVND&theme=tokyonight" alt="Most Used Languages"/>
+**Stack do projeto:** Python, FastAPI, PostgreSQL, SQLAlchemy, Docker e Git.
 
-</div>
-
-<div align="center">
-
-![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMatheusVND&query=%24.public_repos&label=Repositories&color=007ACC&style=for-the-badge&logo=github)
-
-![Followers](https://img.shields.io/github/followers/MatheusVND?style=for-the-badge&logo=github&label=Followers&color=007ACC)
-
-![Stars](https://img.shields.io/github/stars/MatheusVND?style=for-the-badge&logo=github&label=Stars&color=007ACC)
-
-</div>
-
----
-
-## 🛠️ Linguagens e tecnologias
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-</div>
-
----
-
-## ⚙️ Ferramentas de desenvolvimento
-
-<div align="center">
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-</div>
-
----
-
-## 📈 Atividade de desenvolvimento
-
-<div align="center">
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MatheusVND&theme=tokyonight" alt="Contribution Activity"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MatheusVND&theme=tokyonight" alt="Commit Languages"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MatheusVND&theme=tokyonight&utcOffset=-3" alt="Productive Time"/>
-
-</div>
-
----
-
-## 🚀 Áreas de interesse
-
-- Engenharia de Software
-- Inteligência Artificial
-- Desenvolvimento Web
-- Automação de Processos
-- Segurança da Informação
-- Arquitetura de Software
-- Suporte Técnico
-- Banco de Dados
-
----
-
-
-## 🚀 Projeto em destaque
-
-### 🚌 BusTrack — Sistema de Rastreamento Veicular
-
-![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow?style=for-the-badge)
-![Version](https://img.shields.io/badge/Versão-MVP-blue?style=for-the-badge)
-
-O BusTrack é um projeto de software voltado ao rastreamento de veículos, com foco no acompanhamento de localização via GPS, monitoramento de rotas e gestão de informações de transporte.
-
-### Objetivos do projeto
-
-- Rastreamento de veículos via GPS.
-- Monitoramento de localização em mapas.
-- Gerenciamento de veículos, rotas e paradas.
-- Desenvolvimento de uma API.
-- Armazenamento de dados.
-- Segurança e proteção das informações.
-
-### Tecnologias utilizadas
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Etapas de desenvolvimento
+**Etapas de desenvolvimento:**
 
 - [x] Estrutura inicial do backend
 - [x] Configuração inicial do banco de dados
@@ -140,10 +37,74 @@ O BusTrack é um projeto de software voltado ao rastreamento de veículos, com f
 - [ ] Testes de integração
 - [ ] Publicação do sistema
 
----
+### Outros projetos
 
-## 📂 Outros projetos
+| Projeto | Descrição | Situação |
+| --- | --- | --- |
+| SGP — Seleção e Gestão de Pessoas | Aplicação web para recrutamento, seleção e gerenciamento de candidatos. | Projeto acadêmico |
+| Borges Burger | Cardápio digital e automação de pedidos via WhatsApp. | Protótipo com finalidade comercial |
+| M&M Delivery | Plataforma digital de pedidos para pizzarias. | Protótipo com finalidade comercial |
 
-Desenvolvimento de projetos acadêmicos e pessoais voltados à engenharia de software, automação e inteligência artificial.
+## Tecnologias e ferramentas
 
-[![Repositories](https://img.shields.io/badge/Explorar_meus_repositórios-181717?style=for-the-badge&logo=github)](https://github.com/MatheusVND?tab=repositories)
+Tecnologias utilizadas em projetos, estudadas na graduação ou em aprofundamento. Os ícones não representam níveis de domínio.
+
+**Programação**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+
+**Backend e APIs**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST](https://img.shields.io/badge/APIs-REST-007ACC?style=flat-square)
+
+**Banco de dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Infraestrutura e versionamento**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Ferramentas**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+## Áreas de interesse e aprendizado
+
+- Desenvolvimento backend e integração de APIs.
+- Inteligência artificial e automação de processos.
+- Arquitetura de software e bancos de dados.
+- Segurança da informação e suporte técnico.
+
+## Eventos
+
+- **DevFest Goiânia 2026** — participação em 28/11/2026.
+
+## Estatísticas do GitHub
+
+<div align="center">
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MatheusVND&theme=tokyonight" alt="Estatísticas gerais do GitHub" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MatheusVND&theme=tokyonight" alt="Linguagens por repositório" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MatheusVND&theme=tokyonight" alt="Histórico de contribuições" />
+
+</div>
+
+## Contato e repositórios
+
+[![GitHub](https://img.shields.io/badge/GitHub-MatheusVND-181717?style=flat-square&logo=github)](https://github.com/MatheusVND)
+
+[Explorar meus repositórios públicos](https://github.com/MatheusVND?tab=repositories)
